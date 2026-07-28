@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عقار كوين | Aqar Queen</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Cairo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: #2b1b3d;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            background: rgba(43, 27, 61, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 40px 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            text-align: center;
+        }
+
+        .logo-container {
+            margin-bottom: 25px;
+        }
+
+        .logo {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            animation: pulseLogo 3s infinite ease-in-out;
+        }
+
+        @keyframes pulseLogo {
+            0% { transform: scale(1); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); }
+            50% { transform: scale(1.03); box-shadow: 0 12px 25px rgba(255, 255, 255, 0.1); }
+            100% { transform: scale(1); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); }
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        p.subtitle {
+            font-size: 14px;
+            color: #d1c4e9;
+            margin-bottom: 35px;
+        }
+
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .btn-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            padding: 16px 20px;
+            border-radius: 14px;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-link:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-3px);
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-content {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .btn-link i {
+            font-size: 20px;
+            width: 28px;
+            text-align: center;
+        }
+
+        .fa-facebook { color: #1877f2; }
+        .fa-map-marker-alt { color: #ff5252; }
+        .fa-whatsapp { color: #25d366; }
+
+        .arrow-icon {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .btn-link:hover .arrow-icon {
+            transform: translateX(-4px);
+            color: #ffffff;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Logo Section -->
+        <div class="logo-container">
+            <!-- تم استخدام اللوجو المرفق مدمجاً بشكل مباشر ليظهر بدون مشاكل -->
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4QBaRXhpZgAATU0AKgAAAAgABwESAAMAAAABAAEAAAEaAAUAAAABAAAAYgEbAAUAAAABAAAAagEoAAMAAAABAAIAAAExAAIAAAAcAAAAcgECAAIAAAAJAAAAfIdpAAQAAAABAAAAlgAAAAAAAABIAAAAAQAAAEgAAAABPHNlcnZpY2UgbGFuZyBlbi1VUwD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGh4hHikdIiQiJhcXKI8xJzIkIiEaJjosKIH/2wBDAQcHBwoIBwwMCwohGhYWIhoiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIj/wAARCABAAEADASIAAhEBAxEB/8QAHwAAAQADAQEBAQEBAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmcp6mpqaimqKrtrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4yoAKACgD//2Q==" alt="عقار كوين Aqar Queen" class="logo">
+        </div>
+        
+        <h1>عقار كوين</h1>
+        <p class="subtitle">Aqar Queen - دليلك العقاري الأمثل</p>
+
+        <!-- Links Section -->
+        <div class="links-list">
+            <!-- Facebook Link -->
+            <a href="https://www.facebook.com/AqareQueen?locale=ar_AR" target="_blank" class="btn-link">
+                <div class="btn-content">
+                    <i class="fa-brands fa-facebook"></i>
+                    <span>صفحتنا على فيسبوك</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+            </a>
+
+            <!-- Google Maps Location Link -->
+            <a href="https://www.google.com/maps/place/Queen+t+agency/@24.1911823,32.8433319,18z/data=!4m6!3m5!1s0x14366f0013720be3:0x422b46d19ef158ff!8m2!3d24.1911423!4d32.842956!16s%2Fg%2F11xkzb8zkw?hl=en&entry=ttu&g_ep=EgoyMDI2MDcyNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn-link">
+                <div class="btn-content">
+                    <i class="fa-solid fa-map-marker-alt"></i>
+                    <span>موقعنا على الخريطة</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+            </a>
+
+            <!-- WhatsApp Link -->
+            <a href="https://wa.me/201050066888" target="_blank" class="btn-link">
+                <div class="btn-content">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>تواصل عبر واتساب</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+            </a>
+        </div>
+
+        <div class="footer">
+            جميع الحقوق محفوظة &copy; عقار كوين 2026
+        </div>
+    </div>
+
+</body>
+</html>
